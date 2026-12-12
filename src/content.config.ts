@@ -1,5 +1,4 @@
 import { defineCollection } from 'astro:content'
-import { airtableLoader } from '@ascorbic/airtable-loader'
 import { glob } from 'astro/loaders'
 import { z } from 'astro/zod'
 
@@ -16,14 +15,6 @@ const blog = defineCollection({
     }),
 })
 
-const wish_list = defineCollection({
-    loader: airtableLoader({
-        base: import.meta.env.BASE_WISH_LIST,
-        table: "Wish List",
-    }),
-})
-
 export const collections = {
     blog,
-    wish_list,
 }
