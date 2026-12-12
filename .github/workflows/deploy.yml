@@ -22,9 +22,6 @@ jobs:
         uses: actions/checkout@v4
       - name: Install, build, and upload your site
         uses: withastro/action@v3
-        env:
-          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
-          BASE_WISH_LIST: ${{ secrets.BASE_WISH_LIST }}
 
   deploy:
     needs: build
